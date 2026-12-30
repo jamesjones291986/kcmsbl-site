@@ -1,0 +1,16 @@
+<!--
+Paste into a HomeTeamsOnline custom page: open the page editor, click "Source", replace the
+old HTML with the block below, change PAGE to the page's file (e.g. rules.html,
+champions/index.html), and save.
+
+The script makes the frame exactly as tall as the page. If HTO strips the <script>, the
+frame still works at its starting height (2400px); just change that number to fit.
+-->
+<iframe class="kcmsbl-page" src="https://pages.kcmsbl.com/PAGE" title="KCMSBL" style="width:100%;height:2400px;border:0" scrolling="no"></iframe>
+<script>
+window.addEventListener('message',function(e){
+  if(e.origin!=='https://pages.kcmsbl.com'||!e.data||!e.data.kcmsblHeight)return;
+  document.querySelectorAll('iframe.kcmsbl-page').forEach(function(f){
+    if(f.contentWindow===e.source)f.style.height=(e.data.kcmsblHeight+20)+'px';});
+});
+</script>

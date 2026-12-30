@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KCMSBL - World Series Champions</title>
+<script>
+// Links to other sites (www.kcmsbl.com, forms) open in the full window, not inside the frame;
+// links between these pages stay in the frame. Then tell the page embedding this one
+// (HomeTeamsOnline) how tall it is, so the frame can fit it.
+(function(){function send(){try{parent.postMessage({kcmsblHeight:document.documentElement.scrollHeight,
+  page:location.pathname},'*');}catch(e){}}
+ window.addEventListener('load',function(){
+  [].forEach.call(document.querySelectorAll('a[href]'),function(a){if(a.host&&a.host!==location.host)a.target='_top';});
+  send();});
+ window.addEventListener('resize',send);setTimeout(send,800);})();
+</script>
+<style>body{margin:0;font-family:Arial,sans-serif}</style>
+</head>
+<body>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title></title>
+<style type="text/css">
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, 'Helvetica Neue', sans-serif; }
+.champs-container { max-width: 900px; width: 100%; margin: 0 auto; padding: 40px 20px; }
+
+/* Header */
+.page-header { text-align: center; margin-bottom: 20px; }
+.page-header h1 { font-size: 2.3rem; color: #1a365d; margin-bottom: 5px; }
+.page-header p { font-size: 1rem; color: #4a5568; }
+
+/* Ring Count Banner */
+.ring-banner {
+    background: #1a365d;
+    border-radius: 12px;
+    padding: 24px 30px;
+    margin: 30px 0 50px;
+}
+.ring-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.ring-row:last-child { border-bottom: none; }
+.ring-row .rings {
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    min-width: 70px;
+}
+.ring-row .team-name {
+    font-size: 0.95rem;
+    color: #fff;
+    font-weight: 600;
+    min-width: 120px;
+}
+.ring-row .team-div {
+    font-size: 0.85rem;
+    color: #a0b4c8;
+    min-width: 100px;
+}
+.ring-row .team-years {
+    font-size: 0.85rem;
+    color: #b8860b;
+    font-weight: 500;
+}
+
+/* Timeline */
+.timeline {
+    position: relative;
+    padding-left: 60px;
+}
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 24px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(to bottom, #b8860b, #1a365d);
+    border-radius: 3px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 40px;
+}
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: -42px;
+    top: 8px;
+    width: 20px;
+    height: 20px;
+    background: #b8860b;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    box-shadow: 0 0 0 3px #b8860b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+}
+
+.timeline-year {
+    position: absolute;
+    left: -100px;
+    top: 6px;
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #1a365d;
+    width: 50px;
+    text-align: right;
+}
+
+.timeline-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #b8860b;
+    border-radius: 8px;
+    padding: 20px 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.timeline-card:hover {
+    box-shadow: 0 4px 16px rgba(184, 134, 11, 0.12);
+}
+
+.timeline-team {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #1a365d;
+    margin-bottom: 4px;
+}
+.timeline-division {
+    font-size: 0.95rem;
+    color: #4a5568;
+}
+.timeline-note {
+    font-size: 0.8rem;
+    color: #b8860b;
+    font-weight: 600;
+    margin-top: 6px;
+    font-style: italic;
+}
+
+/* Multi-title year */
+.timeline-item.multi .timeline-card {
+    margin-bottom: 12px;
+}
+
+.footer-note {
+    text-align: center;
+    color: #666;
+    font-size: 0.85rem;
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    .page-header h1 { font-size: 1.7rem; }
+    .timeline { padding-left: 40px; }
+    .timeline::before { left: 14px; }
+    .timeline-dot { left: -32px; }
+    .timeline-year { position: static; margin-bottom: 6px; text-align: left; }
+    .ring-banner { gap: 16px; padding: 18px; }
+    .ring-team .rings { font-size: 1.1rem; }
+}
+</style>
+
+<div class="champs-container">
+    <div class="page-header">
+        <h1>🏆 Kansas City World Series Champions</h1>
+        <p>MSBL World Series · Phoenix, Arizona</p>
+    </div>
+
+    <div class="ring-banner">
+        <div class="ring-row">
+            <span class="rings">💍💍💍</span>
+            <span class="team-name">KC A's</span>
+            <span class="team-div">Father/Son</span>
+            <span class="team-years">'14 · '15 · '20 · '21</span>
+        </div>
+        <div class="ring-row">
+            <span class="rings">💍💍</span>
+            <span class="team-name">KC Royals</span>
+            <span class="team-div">25+</span>
+            <span class="team-years">'21 · '22</span>
+        </div>
+        <div class="ring-row">
+            <span class="rings">💍</span>
+            <span class="team-name">KC Monarchs</span>
+            <span class="team-div">25+</span>
+            <span class="team-years">'18</span>
+        </div>
+        <div class="ring-row">
+            <span class="rings">💍</span>
+            <span class="team-name">KC Athletics</span>
+            <span class="team-div">Father/Son</span>
+            <span class="team-years">'14</span>
+        </div>
+        <div class="ring-row">
+            <span class="rings">💍</span>
+            <span class="team-name">KC Rebels</span>
+            <span class="team-div">18+</span>
+            <span class="team-years">'12</span>
+        </div>
+    </div>
+
+    <div class="timeline">
+        <div class="timeline-item">
+            <div class="timeline-year">2022</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <div class="timeline-team">Kansas City Royals</div>
+                <div class="timeline-division">25+ Mountain Division</div>
+                <div class="timeline-note">🔥 Back-to-back champions</div>
+            </div>
+        </div>
+
+        <div class="timeline-item multi">
+            <div class="timeline-year">2021</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <div class="timeline-team">Kansas City Royals</div>
+                <div class="timeline-division">25+ Mountain Division</div>
+            </div>
+            <div class="timeline-card">
+                <div class="timeline-team">Kansas City A's</div>
+                <div class="timeline-division">Father/Son National Division</div>
+                <div class="timeline-note">🔥 Back-to-back Father/Son champions</div>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-year">2020</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <div class="timeline-team">Kansas City A's</div>
+                <div class="timeline-division">Father/Son Central Division</div>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-year">2018</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <div class="timeline-team">Kansas City Monarchs</div>
+                <div class="timeline-division">25+ National Division</div>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-year">2015</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <div class="timeline-team">Kansas City A's</div>
+                <div class="timeline-division">Father/Son Federal Division</div>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-year">2014</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <div class="timeline-team">Kansas City Athletics</div>
+                <div class="timeline-division">Father/Son Central Division</div>
+                <div class="timeline-note">First KC Father/Son title</div>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-year">2012</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <div class="timeline-team">Kansas City Rebels</div>
+                <div class="timeline-division">18+ Federal Division</div>
+                <div class="timeline-note">⭐ First Kansas City MSBL World Series championship</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-note">
+        8 Championships · 5 Teams · Since 2012<br>
+        Kansas City teams have competed in the MSBL World Series since 2011.
+    </div>
+</div>
+
+</body>
+</html>

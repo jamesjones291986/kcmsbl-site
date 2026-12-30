@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KCMSBL - 2023 Champions</title>
+<script>
+// Links to other sites (www.kcmsbl.com, forms) open in the full window, not inside the frame;
+// links between these pages stay in the frame. Then tell the page embedding this one
+// (HomeTeamsOnline) how tall it is, so the frame can fit it.
+(function(){function send(){try{parent.postMessage({kcmsblHeight:document.documentElement.scrollHeight,
+  page:location.pathname},'*');}catch(e){}}
+ window.addEventListener('load',function(){
+  [].forEach.call(document.querySelectorAll('a[href]'),function(a){if(a.host&&a.host!==location.host)a.target='_top';});
+  send();});
+ window.addEventListener('resize',send);setTimeout(send,800);})();
+</script>
+<style>body{margin:0;font-family:Arial,sans-serif}</style>
+</head>
+<body>
+<style type="text/css">
+    .champions-page-container {
+        max-width: 700px;
+        margin: 0 auto;
+        padding: 20px;
+        text-align: center;
+        font-family: Arial, sans-serif;
+    }
+
+    .champions-page-header {
+        margin-bottom: 30px;
+    }
+
+    .champions-page-header h1 {
+        font-size: 2.5rem;
+        color: #1a365d;
+        margin-bottom: 10px;
+    }
+
+    .champion-card {
+        background: linear-gradient(to right, #1e3a5f, #2d4a6f);
+        color: white;
+        padding: 20px;
+        margin-bottom: 10px;
+        border-radius: 6px;
+        transition: transform 0.2s ease;
+    }
+
+    .champion-card:hover {
+        transform: scale(1.02);
+    }
+
+    .champion-team {
+        font-size: 22px;
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+
+    .champion-league {
+        font-size: 14px;
+        color: #c9a227;
+    }
+
+    .champion-streak {
+        font-size: 12px;
+        color: #a0aec0;
+        margin-top: 5px;
+    }
+</style>
+
+<div class="champions-page-container">
+    <div class="champions-page-header">
+        <h1>2023 Champions</h1>
+    </div>
+
+    <div class="champion-card">
+        <div class="champion-team">🏆 RAYS</div>
+        <div class="champion-league">Federal League (18+) Champions</div>
+    </div>
+
+    <div class="champion-card">
+        <div class="champion-team">🏆 A'S</div>
+        <div class="champion-league">Charlie Holmes American Division (35+) Champions</div>
+    </div>
+
+    <div class="champion-card">
+        <div class="champion-team">🏆 ASTROS</div>
+        <div class="champion-league">Charlie Holmes National Division (35+) Champions</div>
+        <div class="champion-streak">3rd Overall</div>
+    </div>
+
+    <div class="champion-card">
+        <div class="champion-team">🏆 BLUES</div>
+        <div class="champion-league">Scotty Matteson (45+) Champions</div>
+    </div>
+
+    <div class="champion-card">
+        <div class="champion-team">🏆 DRAYS</div>
+        <div class="champion-league">65+ Wood Bat Champions</div>
+    </div>
+</div>
+
+</body>
+</html>

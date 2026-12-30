@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KCMSBL - National</title>
+<script>
+// Links to other sites (www.kcmsbl.com, forms) open in the full window, not inside the frame;
+// links between these pages stay in the frame. Then tell the page embedding this one
+// (HomeTeamsOnline) how tall it is, so the frame can fit it.
+(function(){function send(){try{parent.postMessage({kcmsblHeight:document.documentElement.scrollHeight,
+  page:location.pathname},'*');}catch(e){}}
+ window.addEventListener('load',function(){
+  [].forEach.call(document.querySelectorAll('a[href]'),function(a){if(a.host&&a.host!==location.host)a.target='_top';});
+  send();});
+ window.addEventListener('resize',send);setTimeout(send,800);})();
+</script>
+<style>body{margin:0;font-family:Arial,sans-serif}</style>
+</head>
+<body>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: #333; line-height: 1.6; }
+.container { max-width: 1100px; margin: 0 auto; padding: 40px 20px; }
+.back-link { display: inline-block; margin-bottom: 24px; color: #2c5282; font-size: 1rem; padding: 8px 0; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+.back-link:hover { text-decoration: underline; }
+.page-header { margin-bottom: 32px; }
+.page-header h1 { font-size: 2.2rem; color: #1a365d; margin-bottom: 6px; }
+.page-header .meta { font-size: 1.05rem; color: #4a5568; }
+
+.section { margin-bottom: 28px; }
+.section-header { background: #1a365d; color: #fff; padding: 14px 24px; border-radius: 8px 8px 0 0; font-size: 1.1rem; font-weight: 700; }
+.section-body { background: transparent; border: 1px solid #e2e8f0; border-top: none; border-left: 4px solid #1a365d; border-radius: 0 0 8px 8px; padding: 24px; box-shadow: 0 2px 4px rgba(0,0,0,0.06); }
+
+.bracket { font-family: 'Courier New', monospace; font-size: 0.85rem; line-height: 1.8; white-space: pre; overflow-x: auto; background: rgba(0,0,0,0.02); border: 1px solid #e2e8f0; border-radius: 8px; padding: 20px; margin-bottom: 16px; }
+
+.seeding-template { font-family: 'Courier New', monospace; font-size: 0.9rem; line-height: 2; }
+.seeding-template .blank { border-bottom: 1px solid #999; display: inline-block; min-width: 180px; }
+
+ul { padding-left: 20px; }
+li { margin-bottom: 8px; font-size: 0.95rem; }
+li strong { color: #1a365d; }
+h3 { color: #1a365d; font-size: 1rem; margin: 16px 0 10px; }
+
+@media (max-width: 640px) {
+  .page-header h1 { font-size: 1.6rem; }
+  .bracket { font-size: 0.7rem; padding: 12px; }
+  .container { padding: 20px 12px; }
+  .section-body { padding: 16px; }
+}
+
+</style>
+<div class="container">
+
+<a href="https://www.kcmsbl.com/playoffs" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 1rem; display: inline-block; margin-bottom: 24px;">← Back to All Playoffs</a>
+
+<div class="page-header">
+  <h1>18+ National League Playoffs</h1>
+  <div class="meta">Single Elimination · 4 Teams · Starts Aug 26</div>
+</div>
+
+<!-- BRACKET -->
+<div class="section">
+  <div class="section-header">Bracket</div>
+  <div class="section-body">
+    <pre class="bracket">
+         SEMIFINALS (Aug 26)                   CHAMPIONSHIP (Sep 2)
+
+         #1 seed ──┐
+                   ├── Game 1 (6:30 PM) ──────────┐
+         #4 seed ──┘                              │
+                                                  ├──── 🏆 CHAMPION (7:00 PM)
+         #2 seed ──┐                              │
+                   ├── Game 2 (8:45 PM) ──────────┘
+         #3 seed ──┘
+
+         Same field, back-to-back games.
+         Higher seed is home team in every game.
+    </pre>
+  </div>
+</div>
+
+<!-- SEEDING TEMPLATE -->
+<div class="section">
+  <div class="section-header">Seeding Template</div>
+  <div class="section-body">
+    <div class="seeding-template">
+      #1 Seed: <span class="blank">&nbsp;</span><br>
+      #2 Seed: <span class="blank">&nbsp;</span><br>
+      #3 Seed: <span class="blank">&nbsp;</span><br>
+      #4 Seed: <span class="blank">&nbsp;</span>
+    </div>
+  </div>
+</div>
+
+<!-- SCHEDULE -->
+<div class="section">
+  <div class="section-header">Complete Schedule</div>
+  <div class="section-body">
+    <h3>Semifinals — Wednesday, August 26</h3>
+    <ul>
+      <li><strong>Game 1 — 6:30 PM:</strong> #1 seed vs. #4 seed (higher seed is home)</li>
+      <li><strong>Game 2 — 8:45 PM:</strong> #2 seed vs. #3 seed (higher seed is home)</li>
+      <li>Both games on the same field, back-to-back</li>
+    </ul>
+
+    <h3>Championship — Wednesday, September 2</h3>
+    <ul>
+      <li><strong>Game Time: 7:00 PM</strong></li>
+      <li>Winners of Game 1 vs. Game 2</li>
+      <li>Higher remaining seed is home team</li>
+    </ul>
+
+    <h3>Rain Date</h3>
+    <ul>
+      <li><strong>September 9</strong> — used if either Aug 26 or Sep 2 is rained out</li>
+      <li>If Sep 2 championship conflicts with 35+ field usage, the 35+ game shifts to Sep 9 instead</li>
+    </ul>
+  </div>
+</div>
+
+<!-- TIMELINE -->
+<div class="section">
+  <div class="section-header">Timeline Summary</div>
+  <div class="section-body">
+    <ul>
+      <li><strong>Best case:</strong> Champion crowned September 2 (2 weeks total)</li>
+      <li><strong>Worst case:</strong> Rain delays push to September 9</li>
+      <li><strong>Total games:</strong> 3 (2 semis + 1 championship)</li>
+    </ul>
+  </div>
+</div>
+
+<!-- RULES -->
+<div class="section">
+  <div class="section-header">Key Rules</div>
+  <div class="section-body">
+    <ul>
+      <li><strong>Single elimination</strong> — no second chances. One loss and your season is over.</li>
+      <li><strong>Higher seed is always the home team</strong> in every game of the playoffs.</li>
+      <li><strong>4 teams qualify</strong>, seeded #1 through #4 by regular season record.</li>
+      <li><strong>Same field, back-to-back:</strong> Both semifinal games are played on the same diamond. Game 2 starts after Game 1 concludes.</li>
+      <li><strong>Field conflict rule:</strong> If the Sep 2 championship conflicts with the 35+ division's field needs, the 35+ game shifts to Sep 9.</li>
+      <li><strong>Rain date:</strong> September 9 for any postponements.</li>
+    </ul>
+  </div>
+</div>
+
+</div>
+</body>
+</html>

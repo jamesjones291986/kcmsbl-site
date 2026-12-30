@@ -1,0 +1,375 @@
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: #333; line-height: 1.6; }
+.container { max-width: 1100px; margin: 0 auto; padding: 40px 20px; }
+.back-link { display: inline-block; margin-bottom: 24px; color: #2c5282; font-size: 1rem; padding: 8px 0; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+.back-link:hover { text-decoration: underline; }
+.page-header { margin-bottom: 30px; }
+.page-header h1 { font-size: 2.2rem; color: #1a365d; margin-bottom: 6px; }
+.meta { color: #4a5568; font-size: 1rem; }
+.section-header { color: #1a365d; padding: 16px 0; border-bottom: 2px solid #1a365d; margin-top: 30px; }
+.section-header h2 { font-size: 1.3rem; }
+.section-body { background: transparent; border: none; padding: 24px;  margin-bottom: 20px; }
+.bracket { font-family: 'Courier New', monospace; font-size: 0.82rem; line-height: 1.7; white-space: pre; overflow-x: auto; background: rgba(0,0,0,0.02); border: 1px solid #e2e8f0; border-radius: 8px; padding: 20px; margin-bottom: 20px; }
+h3 { color: #1a365d; margin: 24px 0 12px; font-size: 1.1rem; }
+ul { padding-left: 20px; margin-bottom: 16px; }
+li { margin-bottom: 6px; font-size: 0.92rem; }
+li strong { color: #1a365d; }
+.scenario { background: rgba(0,0,0,0.02); border-left: 3px solid #1a365d; padding: 12px 16px; margin: 12px 0; border-radius: 0 6px 6px 0; }
+.scenario-label { font-weight: 700; color: #1a365d; margin-bottom: 8px; }
+.blank { display: inline-block; width: 180px; border-bottom: 1px solid #999; }
+.option-divider { border: none; border-top: 4px solid #1a365d; margin: 60px 0 40px; }
+.option-header { text-align: center; font-size: 1.8rem; color: #1a365d; margin-bottom: 30px; }
+.jump-nav { text-align: center; margin-bottom: 40px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.jump-nav a { background: transparent; color: #1a365d; border: 2px solid #1a365d; padding: 8px 16px; border-radius: 6px; text-decoration: none; font-size: 0.9rem; font-weight: 600; transition: background 0.2s; }
+.jump-nav a:hover { background: #1a365d; color: #fff; }
+@media (max-width: 640px) {
+  .page-header h1 { font-size: 1.6rem; }
+  .bracket { font-size: 0.72rem; padding: 12px; }
+  .container { padding: 20px 12px; }
+  .option-header { font-size: 1.4rem; }
+}
+
+</style>
+<div class="container">
+  <a href="https://www.kcmsbl.com/playoffs" style="color: #2563eb; text-decoration: underline; font-weight: 600; font-size: 1rem; display: inline-block; margin-bottom: 24px;">&larr; Back to All Playoffs</a>
+
+  <div class="page-header">
+    <h1>18+ Federal League — 2026 Playoffs</h1>
+    <div class="meta">Two format options under consideration &middot; 9 Teams &middot; Starts Aug 30</div>
+  </div>
+
+  <div class="jump-nav" style="text-align:center; margin-bottom:40px; display:flex; flex-wrap:wrap; justify-content:center; gap:10px;">
+    <a href="#double-elim" style="background: #1a365d; color: #ffffff; padding: 8px 16px; border-radius: 6px; text-decoration: none; font-size: 0.9rem; font-weight: 600; display: inline-block;">Option 1: Double Elimination</a>
+    <a href="#series" style="background: #1a365d; color: #ffffff; padding: 8px 16px; border-radius: 6px; text-decoration: none; font-size: 0.9rem; font-weight: 600; display: inline-block;">Option 2: Best-of-3 Series</a>
+  </div>
+
+  <div style="border-left: 4px solid #1a365d; padding: 16px 20px; margin-bottom: 30px; background: rgba(0,0,0,0.02); border-radius: 0 6px 6px 0;">
+    <h2 style="color: #1a365d; margin-bottom: 12px; font-size: 1.3rem;">Quick Summary</h2>
+    <ul style="padding-left: 20px;">
+      <li><strong>9 teams qualify.</strong> #8 and #9 play a play-in game — loser is out.</li>
+      <li><strong>Sundays only.</strong> Time slots: 5:00 PM and 7:30 PM.</li>
+      <li><strong>Starts August 30.</strong> No games Sep 6 (Labor Day).</li>
+      <li><strong>Championship by Oct 11</strong> at the latest.</li>
+      <li><strong>Two format options below</strong> — the league will vote on which one we use.</li>
+    </ul>
+    <p style="margin-top: 12px; font-size: 0.9rem; color: #4a5568;">Scroll down for full bracket details and week-by-week schedules. Once playoffs begin, weekly updates will clarify exactly who plays whom based on results.</p>
+  </div>
+
+
+  <!-- OPTION 1 -->
+  <hr class="option-divider" id="double-elim">
+  <div class="option-header">Option 1: Double Elimination</div>
+
+
+  <div class="section-header"><h2>Bracket</h2></div>
+  <div class="section-body">
+    <div class="bracket">
+PLAY-IN (Aug 30, 5:00 PM)
+  #8 vs #9 — loser eliminated
+
+WINNERS BRACKET                              LOSERS BRACKET
+
+WB Round 1 (Aug 30)                          
+  #1 vs Play-In Winner                       LB Round 1 (Sep 13)
+  #2 vs #7                                     L(#4/#5) vs L(#3/#6)
+  #4 vs #5                                     L(#1/PI) vs L(#2/#7)
+  #3 vs #6                                     2 teams eliminated
+
+WB Round 2 (Sep 13)                          LB Round 2 (Sep 20)
+  W(#1/PI) vs W(#4/#5)                         LB-R1 Winners vs WB-R2 Losers
+  W(#2/#7) vs W(#3/#6)                         2 teams eliminated
+
+WB Final (Sep 20)                            LB Semi (Sep 27)
+  WB-R2 Winners play                           LB-R2 Winners play
+  Winner → Championship                        1 team eliminated
+                                             
+                                             LB Final (Oct 4)
+                                               LB Semi Winner vs WB Final Loser
+                                               Winner → Championship
+
+              CHAMPIONSHIP (Oct 11)
+              WB Champion vs LB Champion
+              If LB wins Game 1, a second game is played immediately.
+    </div>
+  </div>
+
+  <div class="section-header"><h2>Seeding</h2></div>
+  <div class="section-body">
+    <p>Fill in from regular season standings:</p>
+    #1: <span class="blank">&nbsp;</span><br>
+    #2: <span class="blank">&nbsp;</span><br>
+    #3: <span class="blank">&nbsp;</span><br>
+    #4: <span class="blank">&nbsp;</span><br>
+    #5: <span class="blank">&nbsp;</span><br>
+    #6: <span class="blank">&nbsp;</span><br>
+    #7: <span class="blank">&nbsp;</span><br>
+    #8: <span class="blank">&nbsp;</span><br>
+    #9: <span class="blank">&nbsp;</span><br>
+  </div>
+
+  <div class="section-header"><h2>Schedule</h2></div>
+  <div class="section-body">
+
+    <h3>Sunday, August 30 — Opening Night (5 games)</h3>
+    <ul>
+      <li><strong>5:00 PM:</strong> #8 vs #9 (Play-In — loser eliminated)</li>
+      <li><strong>5:00 PM:</strong> #4 vs #5</li>
+      <li><strong>5:00 PM:</strong> #3 vs #6</li>
+      <li><strong>7:30 PM:</strong> #1 vs Winner of #8/#9</li>
+      <li><strong>7:30 PM:</strong> #2 vs #7</li>
+    </ul>
+
+    <h3>Sep 6 — NO GAMES (Labor Day Weekend)</h3>
+
+    <h3>Sunday, September 13 — WB Round 2 + LB Round 1 (4 games)</h3>
+    <ul>
+      <li><strong>WB Round 2:</strong></li>
+      <li>W(#1/Play-In) vs W(#4/#5)</li>
+      <li>W(#2/#7) vs W(#3/#6)</li>
+    </ul>
+    <ul>
+      <li><strong>LB Round 1:</strong></li>
+      <li>L(#4/#5) vs L(#3/#6)</li>
+      <li>L(#1/Play-In) vs L(#2/#7)</li>
+      <li>Losers eliminated (2nd loss).</li>
+    </ul>
+
+    <h3>Sunday, September 20 — WB Final + LB Round 2 (3 games)</h3>
+    <ul>
+      <li><strong>WB Final:</strong> WB-R2 Winners play. Winner is WB Champion.</li>
+      <li><strong>LB Round 2:</strong></li>
+      <li>LB-R1 Winner vs WB-R2 Loser</li>
+      <li>LB-R1 Winner vs WB-R2 Loser</li>
+      <li>Losers eliminated (2nd loss).</li>
+    </ul>
+
+    <h3>Sunday, September 27 — LB Semi (1 game)</h3>
+    <ul>
+      <li><strong>5:00 PM:</strong> LB-R2 Winners play.</li>
+      <li>Loser eliminated.</li>
+    </ul>
+
+    <h3>Sunday, October 4 — LB Final (1 game)</h3>
+    <ul>
+      <li><strong>5:00 PM:</strong> LB Semi Winner vs WB Final Loser</li>
+      <li>Winner advances to Championship. Loser eliminated.</li>
+    </ul>
+
+    <h3>Sunday, October 11 — Championship</h3>
+    <ul>
+      <li><strong>5:00 PM:</strong> WB Champion vs LB Champion</li>
+      <li>If the LB Champion wins, a second game is played at 7:30 PM (the WB Champion has not lost yet).</li>
+      <li>If the WB Champion wins, they are the champion.</li>
+      <li>Higher seed is home.</li>
+    </ul>
+  </div>
+
+  <div class="section-header"><h2>Timeline</h2></div>
+  <div class="section-body">
+    <ul>
+      <li><strong>Aug 30:</strong> Play-In + WB Round 1 (5 games, 1 eliminated)</li>
+      <li><strong>Sep 6:</strong> OFF (Labor Day)</li>
+      <li><strong>Sep 13:</strong> WB Round 2 + LB Round 1 (4 games, 2 eliminated)</li>
+      <li><strong>Sep 20:</strong> WB Final + LB Round 2 (3 games, 2 eliminated)</li>
+      <li><strong>Sep 27:</strong> LB Semi (1 game, 1 eliminated)</li>
+      <li><strong>Oct 4:</strong> LB Final (1 game, 1 eliminated)</li>
+      <li><strong>Oct 11:</strong> Championship (1 or 2 games)</li>
+    </ul>
+  </div>
+
+  <div class="section-header"><h2>Rules</h2></div>
+  <div class="section-body">
+    <ul>
+      <li><strong>Play-In:</strong> #8 vs #9. Single elimination. Loser is out.</li>
+      <li><strong>Double elimination</strong> for all remaining teams. One loss drops you to the Losers Bracket. Two losses and you are out.</li>
+      <li><strong>All bracket games are single games.</strong></li>
+      <li><strong>Championship:</strong> WB Champion vs LB Champion. If LB wins, a second game is played immediately (WB team has not lost yet).</li>
+      <li><strong>Higher seed (better record, lower number) is home</strong> for Games 1 and 3 of the Championship.</li>
+      <li><strong>Day:</strong> Sundays.</li>
+      <li><strong>Time slots:</strong> 5:00 PM and 7:30 PM.</li>
+      <li><strong>Fields:</strong> Fenway, Royal, and Macken Park.</li>
+    </ul>
+  </div>
+
+
+
+  <!-- OPTION 2 -->
+  <hr class="option-divider" id="series">
+  <div class="option-header">Option 2: Best-of-3 Series at Every Round</div>
+
+
+  <div class="section-header"><h2>Bracket</h2></div>
+  <div class="section-body">
+    <div class="bracket">
+PLAY-IN DH (Aug 30): #8 vs #9
+  Tiebreaker if split: 1) Fewer runs allowed  2) More runs scored  3) #8 advances
+
+QF (Aug 30 - Sep 13)         SEMIFINALS (Sep 20-27)         CHAMPIONSHIP (Sep 27 or Oct 4)
+
+  QF-A: #1 vs Play-In W ──┐
+                           ├── SF-E (Best-of-3) ──┐
+  QF-C: #4 vs #5 ─────────┘                      ├── CHAMPION (Best-of-3)
+                                                  │
+  QF-D: #2 vs #7 ─────────┐                      │
+                           ├── SF-F (Best-of-3) ──┘
+  QF-B: #3 vs #6 ─────────┘
+
+  #1, #2, #7: BYE on Aug 30 (enter Sep 13)
+  #3 vs #6 and #4 vs #5: Start Aug 30 as doubleheaders
+    </div>
+  </div>
+
+  <div class="section-header"><h2>Seeding</h2></div>
+  <div class="section-body">
+    <p>Fill in from regular season standings:</p>
+    #1: <span class="blank">&nbsp;</span> &larr; BYE<br>
+    #2: <span class="blank">&nbsp;</span> &larr; BYE<br>
+    #3: <span class="blank">&nbsp;</span><br>
+    #4: <span class="blank">&nbsp;</span><br>
+    #5: <span class="blank">&nbsp;</span><br>
+    #6: <span class="blank">&nbsp;</span><br>
+    #7: <span class="blank">&nbsp;</span> &larr; BYE<br>
+    #8: <span class="blank">&nbsp;</span><br>
+    #9: <span class="blank">&nbsp;</span><br>
+  </div>
+
+  <div class="section-header"><h2>Schedule — All Scenarios</h2></div>
+  <div class="section-body">
+
+    <h3>Part 1 — Sunday, August 30 (Play-In + QF Start)</h3>
+    <p>Seeds #1, #2, and #7 have a bye.</p>
+    <ul>
+      <li><strong>Fenway (5:00 &amp; 7:30):</strong> Play-In — #8 vs #9 (Games 1 &amp; 2). If split: tiebreaker.</li>
+      <li><strong>Royal (5:00 &amp; 7:30):</strong> QF-C — #4 vs #5 (Games 1 &amp; 2)</li>
+      <li><strong>Macken Park (5:00 &amp; 7:30):</strong> QF-B — #3 vs #6 (Games 1 &amp; 2)</li>
+    </ul>
+
+    <h3>Part 2 — Sunday, September 13 (QF Continue)</h3>
+    <p>#1, #2, and #7 enter. Series A and D begin. If B or C need a Game 3, it is played today.</p>
+
+    <div class="scenario">
+      <div class="scenario-label">Scenario A — Both B and C swept on Aug 30</div>
+      <ul>
+        <li><strong>Fenway (5:00 &amp; 7:30):</strong> QF-A — #1 vs Play-In Winner (Games 1 &amp; 2)</li>
+        <li><strong>Royal (5:00 &amp; 7:30):</strong> QF-D — #2 vs #7 (Games 1 &amp; 2)</li>
+      </ul>
+    </div>
+
+    <div class="scenario">
+      <div class="scenario-label">Scenario B — One of B/C needs Game 3</div>
+      <ul>
+        <li><strong>5:00 PM (Macken):</strong> QF Game 3 (the series that split)</li>
+        <li><strong>5:00 PM (Fenway):</strong> QF-A Game 1 — #1 vs Play-In Winner</li>
+        <li><strong>5:00 PM (Royal):</strong> QF-D Game 1 — #2 vs #7</li>
+        <li><strong>7:30 PM (Fenway):</strong> QF-A Game 2</li>
+        <li><strong>7:30 PM (Royal):</strong> QF-D Game 2</li>
+      </ul>
+    </div>
+
+    <div class="scenario">
+      <div class="scenario-label">Scenario C — Both B and C need Game 3</div>
+      <ul>
+        <li><strong>5:00 PM (Macken, home field, or Creekside):</strong> QF-B Game 3 — #3 vs #6</li>
+        <li><strong>5:00 PM (Macken, home field, or Creekside):</strong> QF-C Game 3 — #4 vs #5</li>
+        <li><strong>5:00 PM (Royal):</strong> QF-D Game 1 — #2 vs #7</li>
+        <li><strong>7:30 PM (Fenway):</strong> QF-A Game 1 — #1 vs Play-In Winner</li>
+        <li><strong>7:30 PM (Royal):</strong> QF-D Game 2 — #2 vs #7</li>
+      </ul>
+      <p>Series A only gets Game 1 this week. Game 2 moves to September 20th.</p>
+    </div>
+
+    <h3>Part 3 — Sunday, September 20 (QF Conclude + SF Begin)</h3>
+    <p>All QF series must be completed. SF series begin immediately after.</p>
+
+    <div class="scenario">
+      <div class="scenario-label">Scenario A — All QF done (A and D swept on Sep 13)</div>
+      <ul>
+        <li><strong>Fenway (5:00 &amp; 7:30):</strong> SF-E — Winner A vs Winner C (Games 1 &amp; 2)</li>
+        <li><strong>Royal (5:00 &amp; 7:30):</strong> SF-F — Winner D vs Winner B (Games 1 &amp; 2)</li>
+      </ul>
+    </div>
+
+    <div class="scenario">
+      <div class="scenario-label">Scenario B — One or both of A/D need Game 3</div>
+      <ul>
+        <li><strong>5:00 PM:</strong> QF Game 3(s) for any series that split</li>
+        <li><strong>7:30 PM:</strong> SF Game 1 begins — the G3 winner plays their SF opponent at 7:30</li>
+      </ul>
+      <p>Teams who already advanced are waiting at 7:30 for their semifinal to start.</p>
+    </div>
+
+    <h3>Part 4 — Sunday, September 27 (SF Conclude / Championship May Begin)</h3>
+
+    <div class="scenario">
+      <div class="scenario-label">Scenario A — Both SF started as DH on Sep 20 and both swept</div>
+      <p>Championship begins:</p>
+      <ul>
+        <li><strong>Fenway (5:00 &amp; 7:30):</strong> Championship Games 1 &amp; 2</li>
+      </ul>
+    </div>
+
+    <div class="scenario">
+      <div class="scenario-label">Scenario B — Both SF started as DH, one or both need Game 3</div>
+      <ul>
+        <li><strong>5:00 PM (Fenway):</strong> SF-E Game 3 (if needed)</li>
+        <li><strong>5:00 PM (Royal):</strong> SF-F Game 3 (if needed)</li>
+      </ul>
+      <p>Championship begins October 4th.</p>
+    </div>
+
+    <div class="scenario">
+      <div class="scenario-label">Scenario C — SF started with only Game 1 on Sep 20</div>
+      <ul>
+        <li><strong>Fenway (5:00 &amp; 7:30):</strong> SF-E — Game 2, Game 3 if needed</li>
+        <li><strong>Royal (5:00 &amp; 7:30):</strong> SF-F — Game 2, Game 3 if needed</li>
+      </ul>
+      <p>Championship begins October 4th.</p>
+    </div>
+
+    <h3>Part 5 — Championship</h3>
+    <p>Championship begins as soon as both SF are complete. Always starts on its own day as a doubleheader.</p>
+    <ul>
+      <li><strong>Earliest start:</strong> September 27 (if all series sweep)</li>
+      <li><strong>Latest start:</strong> October 4</li>
+      <li><strong>Game 3 (if needed):</strong> Following Sunday (Oct 4 or Oct 11)</li>
+      <li>Higher seed is home for Games 1 and 3.</li>
+    </ul>
+  </div>
+
+  <div class="section-header"><h2>Timeline</h2></div>
+  <div class="section-body">
+    <div class="bracket">
+BEST CASE (all sweeps):                    WORST CASE (all go to G3):
+Aug 30: Play-in + QF (3v6, 4v5) done      Aug 30: Play-in + QF G1/G2 (splits)
+Sep 13: QF (1v8, 2v7) done                Sep 13: QF G3s + QF A/D begin
+Sep 20: SF doubleheaders → both sweep     Sep 20: QF A/D G3 + SF G1
+Sep 27: CHAMPIONSHIP DH                   Sep 27: SF G2/G3
+Oct 4:  Champ G3 if needed                Oct 4:  CHAMPIONSHIP DH
+Oct 11: Rain date                          Oct 11: Champ G3 if needed
+
+The format completes in 5-6 weeks regardless of scenario.
+    </div>
+  </div>
+
+  <div class="section-header"><h2>Rules</h2></div>
+  <div class="section-body">
+    <ul>
+      <li><strong>Play-In:</strong> #8 vs #9 doubleheader. If split: tiebreaker (fewer runs allowed &rarr; more runs scored &rarr; #8 advances).</li>
+      <li><strong>All other rounds:</strong> Best-of-3 series.</li>
+      <li><strong>Doubleheader format:</strong> Series begin as a DH (5:00 &amp; 7:30). If split, Game 3 the following week.</li>
+      <li><strong>Championship:</strong> Always starts on its own day as a doubleheader.</li>
+      <li><strong>Higher seed (better record, lower number) is home</strong> for Games 1 and 3.</li>
+      <li><strong>Seeding benefits:</strong> #1 and #2 get 2 weeks rest + home field entire playoffs. #3/#4 get home field in QF. #8/#9 must survive play-in just to enter the bracket.</li>
+      <li><strong>Day:</strong> Sundays.</li>
+      <li><strong>Time slots:</strong> 5:00 PM and 7:30 PM.</li>
+      <li><strong>Fields:</strong> Fenway, Royal, and Macken Park.</li>
+      <li><strong>Minimum:</strong> Every team is guaranteed at least 2 playoff games.</li>
+    </ul>
+  </div>
+
+
+
+</div>

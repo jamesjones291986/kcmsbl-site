@@ -1,0 +1,348 @@
+<style type="text/css">
+    .join-container {
+        max-width: 900px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 20px;
+    }
+
+    .join-header {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .join-header h1 {
+        font-size: 2.5rem;
+        color: #1a365d;
+        margin-bottom: 10px;
+    }
+
+    .join-header p {
+        font-size: 1.1rem;
+        color: #4a5568;
+    }
+
+    .card-container {
+        display: flex;
+        gap: 30px;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-bottom: 50px;
+    }
+
+    /* The whole card is a single link. Previously the icon, title, text and
+       arrow were each their own nested <a>, so a card was four separate links
+       stacked on top of each other and the layout broke. */
+    .card {
+        background: #e8f0f8;
+        border-radius: 12px;
+        padding: 40px 30px;
+        width: 320px;
+        text-align: center;
+        text-decoration: none;
+        color: inherit;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition:
+            transform 0.2s ease,
+            box-shadow 0.2s ease;
+        border: 1px solid #d1d9e0;
+        display: block;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+        border-color: #c41e3a;
+    }
+
+    .card-icon {
+        font-size: 3.5rem;
+        margin-bottom: 20px;
+    }
+
+    .card h2 {
+        font-size: 1.5rem;
+        color: #1a365d;
+        margin-bottom: 15px;
+    }
+
+    .card p {
+        font-size: 1rem;
+        color: #666;
+        line-height: 1.6;
+    }
+
+    .card-arrow {
+        margin-top: 25px;
+        font-size: 1.5rem;
+        color: #c41e3a;
+        transition: transform 0.2s ease;
+    }
+
+    .card:hover .card-arrow {
+        transform: translateX(5px);
+    }
+
+    .find-team {
+        border-top: 4px solid #1a365d;
+    }
+
+    .start-team {
+        border-top: 4px solid #c41e3a;
+    }
+
+    /* What to Expect / new player info */
+    .info-section {
+        margin-top: 10px;
+    }
+
+    .info-section h2 {
+        font-size: 1.8rem;
+        color: #1a365d;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .info-section .intro {
+        text-align: center;
+        color: #4a5568;
+        margin-bottom: 30px;
+    }
+
+    .info-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 20px;
+    }
+
+    .info-card {
+        background: #e8f0f8;
+        border-radius: 12px;
+        padding: 24px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        border: 1px solid #d1d9e0;
+        border-left: 4px solid #1a365d;
+    }
+
+    .info-card h3 {
+        font-size: 1.2rem;
+        color: #1a365d;
+        margin-bottom: 12px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .info-card p,
+    .info-card li {
+        font-size: 0.95rem;
+        color: #444;
+        line-height: 1.6;
+    }
+
+    .info-card ul {
+        margin: 0;
+        padding-left: 18px;
+    }
+
+    .info-card a {
+        color: #2563eb;
+        text-decoration: underline;
+    }
+
+    .cost-note {
+        font-size: 0.82rem;
+        color: #666;
+        font-style: italic;
+        margin-top: 10px;
+    }
+
+    .info-links {
+        text-align: center;
+        margin-top: 30px;
+    }
+
+    .info-links a {
+        display: inline-block;
+        margin: 5px 10px;
+        color: #2563eb;
+        text-decoration: underline;
+        font-weight: 600;
+    }
+
+    @media (max-width: 700px) {
+        .card {
+            width: 100%;
+        }
+
+        .join-header h1 {
+            font-size: 2rem;
+        }
+    }
+</style>
+<div class="join-container">
+    <div class="join-header">
+        <h1>Join the League</h1>
+
+        <p>Ready to play? Choose the option that fits you best.</p>
+    </div>
+
+    <div class="card-container">
+        <a
+            class="card find-team"
+            href="https://forms.office.com/Pages/ResponsePage.aspx?id=EsWvvtMrfUG94X-z-nKXm-0TF1cqMPdLjZYQvkaNYFNUQzVJVU5RM1BMU0pCODQ5QUg2V1pMRUNRMC4u"
+        >
+            <div class="card-icon">⚾</div>
+            <h2>Find a Team</h2>
+            <p>
+                Looking to join an existing team? Register as a free agent and
+                we&#39;ll help connect you with teams looking for players.
+            </p>
+            <div class="card-arrow">&rarr;</div>
+        </a>
+
+        <a
+            class="card start-team"
+            href="https://forms.office.com/Pages/ResponsePage.aspx?id=EsWvvtMrfUG94X-z-nKXm-0TF1cqMPdLjZYQvkaNYFNUNUxJU0pKWjNBVjFOQ0xOVkkySFlHQ1JJOS4u"
+        >
+            <div class="card-icon">🏆</div>
+            <h2>Start a Team</h2>
+            <p>
+                Want to put together your own squad? Register as a team
+                organizer and get your team into the league.
+            </p>
+            <div class="card-arrow">&rarr;</div>
+        </a>
+    </div>
+
+    <!-- What new players need to know -->
+    <div class="info-section">
+        <h2>What to Expect</h2>
+
+        <p class="intro">
+            New to the KCMSBL? Here&#39;s the quick rundown before you sign up.
+        </p>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>💵 Rough Cost to Play</h3>
+
+                <p>
+                    Each league has a player fee that covers fields, umpires,
+                    baseballs, insurance and national fees. Rough per-player
+                    estimates for a full season:
+                </p>
+
+                <ul>
+                    <li>National (18+) &mdash; <strong>~$370</strong> (13 games)</li>
+                    <li>Federal (18+) &mdash; <strong>~$515</strong> (18 games)</li>
+                    <li>Charlie Holmes (35+) &mdash; <strong>~$630</strong> (24 games)</li>
+                    <li>Scotty Matteson (45+) &mdash; <strong>~$525</strong> (20 games)</li>
+                    <li>55+ &mdash; <strong>~$450</strong> (20 games)</li>
+                    <li>65+ &mdash; <strong>~$385</strong> (16 games)</li>
+                    <li>Fall Ball (18+) &mdash; <strong>~$180</strong> (6 games)</li>
+                </ul>
+
+                <p class="cost-note">
+                    Estimates assume a roster of 13 players; your actual cost
+                    depends on your team&#39;s final roster size. Your team
+                    organizer will confirm the exact amount.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>📍 Where We Play</h3>
+
+                <p>
+                    Most games are played at the
+                    <strong>Mid America Sports Complex (MASC)</strong> in
+                    Shawnee, KS &mdash; a well-maintained turf facility.
+                </p>
+
+                <p>
+                    Some leagues also use
+                    <strong>Macken Park</strong> (North Kansas City),
+                    <strong>Johnson County fields</strong>,
+                    <strong>Homefield</strong> and
+                    <strong>Creekside</strong>, depending on the schedule.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>🕖 Game Times</h3>
+
+                <p>
+                    Games are played on <strong>weeknight and Sunday
+                    evenings</strong>, so they fit around work and family. Most
+                    dates have two games &mdash; an early and a late slot.
+                </p>
+
+                <ul>
+                    <li>Federal (18+) &mdash; Sundays, 5:00 &amp; 7:30 PM</li>
+                    <li>National (18+) &mdash; Wednesdays, 6:30 &amp; 8:45 PM</li>
+                    <li>Charlie Holmes (35+) &mdash; Wednesdays, 6:30 &amp; 8:45 PM</li>
+                    <li>Scotty Matteson (45+) &mdash; Mondays, 6:30 &amp; 8:45 PM</li>
+                    <li>55+ &mdash; Thursdays, 6:30 &amp; 8:45 PM</li>
+                    <li>Wood Bat 65+ &mdash; Tuesdays, 6:30 &amp; 8:45 PM</li>
+                    <li>Fall Ball (18+) &mdash; Thursdays, 6:30 &amp; 8:30 PM</li>
+                </ul>
+            </div>
+
+            <div class="info-card">
+                <h3>🎽 Equipment</h3>
+
+                <p>
+                    Players provide their own gear. A few things to know before
+                    your first game:
+                </p>
+
+                <ul>
+                    <li><strong>Wood bats only</strong> &mdash; composite wood is
+                        a good choice for newer players</li>
+                    <li><strong>Turf shoes or rubber cleats</strong> &mdash; no
+                        metal spikes on the turf fields</li>
+                </ul>
+
+                <p>
+                    <a
+                        href="https://media.hometeamsonline.com/photos/baseball/KCMSBL/KCMSBL_Equipment_Guide.pdf"
+                        target="_blank"
+                        >Download the full Equipment Guide (PDF) &rarr;</a
+                    >
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>🗓️ Seasons &amp; Schedule</h3>
+
+                <p>
+                    The main <strong>spring/summer season</strong> runs roughly
+                    April through late summer, with
+                    <strong>12&ndash;22 regular-season games</strong> depending
+                    on the league, followed by playoffs.
+                </p>
+
+                <p>
+                    A shorter <strong>Fall League</strong> (18+) runs in
+                    September and October.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>🤝 What It&#39;s Like</h3>
+
+                <p>
+                    Our leagues are <strong>competitive but welcoming</strong>.
+                    Teams are used to helping newer players get up to speed, and
+                    there&#39;s an age bracket for just about everyone &mdash;
+                    from 18+ all the way up to 65+.
+                </p>
+            </div>
+        </div>
+
+        <div class="info-links">
+            <a href="https://www.kcmsbl.com/teams/default.asp?u=KCMSBL&amp;s=baseball&amp;p=custom&amp;pagename=League+Information">See full league details &rarr;</a>
+            <a href="https://www.kcmsbl.com/teams/default.asp?u=KCMSBL&amp;s=baseball&amp;p=custom&amp;pagename=Rules">League rules &rarr;</a>
+        </div>
+    </div>
+</div>
