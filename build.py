@@ -51,6 +51,26 @@ def title_of(path: Path) -> str:
     return 'KCMSBL - ' + path.stem.replace('_', ' ').replace('-', ' ').title()
 
 
+def embed(rel: str) -> str:
+    """The block to paste into an HTO custom page (Source view) for pages/<rel>."""
+    return (f'<iframe class="kcmsbl-page" src="https://{DOMAIN}/{rel}" title="KCMSBL" '
+            'style="width:100%;height:2400px;border:0" scrolling="no"></iframe>\n'
+            '<script>window.addEventListener("message",function(e){if(e.origin!=="https://' + DOMAIN + '"'
+            '||!e.data||!e.data.kcmsblHeight)return;document.querySelectorAll("iframe.kcmsbl-page").forEach('
+            'function(f){if(f.contentWindow===e.source)f.style.height=(e.data.kcmsblHeight+20)+"px";});});</script>')
+
+
+def write_embeds(pages):
+    lines = ['# HTO embed code, one block per page', '',
+             'In HomeTeamsOnline: open the custom page, click **Source** in the editor, replace everything with',
+             'the block for that page, save. After that, edits here (python3 build.py, push) show up on the',
+             'site by themselves. This list is rewritten by `python3 build.py`.', '']
+    for p in pages:
+        rel = p.relative_to(SRC).as_posix()
+        lines += [f'## {rel}', '```html', embed(rel), '```', '']
+    (ROOT / 'EMBEDS.md').write_text('\n'.join(lines))
+
+
 def build():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -73,7 +93,8 @@ def build():
     (OUT / 'index.html').write_text(
         '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>KCMSBL pages</title></head>'
         f'<body style="font-family:Arial,sans-serif"><h1>KCMSBL pages</h1><ul>{links}</ul></body></html>\n')
-    print(f'built {len(pages)} pages into docs/')
+    write_embeds(pages)
+    print(f'built {len(pages)} pages into docs/ (embed code for each in EMBEDS.md)')
 
 
 if __name__ == '__main__':
