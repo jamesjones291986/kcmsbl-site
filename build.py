@@ -41,7 +41,9 @@ WRAP = """<!DOCTYPE html>
 <title>{title}</title>
 <link rel="stylesheet" href="https://www.kcmsbl.com/lib/bootstrap/css/bootstrap-3.3.5.min.css">
 {extra}
-<style>body{{margin:0;background:transparent}}</style>
+<style>/* what HTO's content box gives a pasted page (measured on the live site) */
+body{{margin:0;background:transparent;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;color:#000}}
+ul{{padding-left:0}}li{{margin-bottom:8px}}p{{margin:0 0 15px}}a{{color:#000077}}</style>
 </head>
 <body>
 {body}
