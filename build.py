@@ -6,6 +6,8 @@ plus HTML). This wraps each one into a full web page in docs/ for GitHub Pages
 (pages.kcmsbl.com), so HTO can embed it with one <iframe> line:
   - links to other sites open in the full browser window, not inside the frame
   - the page tells HTO its height, so the frame can size itself (see embed.html)
+  - the same Bootstrap stylesheet HTO loads (14px Helvetica, border-box sizing), because the
+    pages were written inside HTO and look wrong without it
 Pages that are already full documents (start with <!DOCTYPE or <html>) get the same two
 additions inside their <head>.
 
@@ -37,8 +39,9 @@ WRAP = """<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{title}</title>
+<link rel="stylesheet" href="https://www.kcmsbl.com/lib/bootstrap/css/bootstrap-3.3.5.min.css">
 {extra}
-<style>body{{margin:0;font-family:Arial,sans-serif}}</style>
+<style>body{{margin:0;background:transparent}}</style>
 </head>
 <body>
 {body}
