@@ -43,7 +43,7 @@ WRAP = """<!DOCTYPE html>
 {extra}
 <style>/* what HTO's content box gives a pasted page (measured on the live site) */
 body{{margin:0;background:transparent;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;color:#000}}
-ul{{padding-left:0}}li{{margin-bottom:8px}}p{{margin:0 0 15px}}a{{color:#000077}}</style>
+ul{{padding-left:0}}li{{margin-bottom:8px}}p{{margin:0 0 10px}}a{{color:#000077}}h1,h2,h3,h4,h5,h6{{font-weight:700}}</style>
 </head>
 <body>
 {body}
